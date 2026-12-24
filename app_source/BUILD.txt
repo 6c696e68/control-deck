@@ -1,0 +1,22 @@
+=== Build lại app Root Tools + đóng gói module ===
+Cần: JDK 17 + Android SDK (build-tools 36.0.0 + platform android-36)
+SDK: ANDROID_HOME, else ANDROID_SDK_ROOT, else ~/Library/Android/sdk.
+
+# 1) build release (RootTools.apk, Deck.apk, module/Deck.apk, modules/08_RootTools_app.zip)
+sh app_source/build.sh
+
+# 2) build demo (cần src-demo/, chỉ ghi Demo.apk + Demo.apk.idsig, không tạo zip)
+sh app_source/build.sh --demo
+
+# 3) chạy test
+sh app_source/tests/run.sh
+
+Ghi chu:
+- Daemon (module/service.sh) chua bien FPS + ro.build.description gan voi version ROM.
+  Doi ROM thi sua 2 cho do cho khop (xem: adb shell getprop ro.build.fingerprint).
+- Package app: com.local.ctrldeck (giao dien native, khong WebView, minSdk 34). Daemon tu pm install moi lan boot.
+- App ghi lenh vao files/: manager_trig, props_trig, usb_trig, bank_trig, keybox_cmd (+pkg/-pkg), oneclick_cmd, kbx_cmd, ping_cmd.
+  Daemon nhan lenh tuc thi bang inotifyd, kiem tra lai trang thai that roi ghi files/deck_state. App chi doc file nay, khong tu doan.
+- Chuan bi app ngan hang: prepare_bank trong module/service.sh, tien do ghi vao oneclick_status (queued|run|ok|err).
+- Bo hien quan ly root: chi hien lai nhung app ma Control Deck da an (danh sach /data/adb/.deck_hidden).
+- Mau: them test vao tests/test_*.sh hoac tests/*HostTest.java, run.sh tu chay.

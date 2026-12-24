@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <style name="Verdict">
+    <item name="android:fontFamily">sans-serif</item>
+    <item name="android:textSize">32sp</item>
+    <item name="android:lineHeight">40sp</item>
+    <item name="android:textFontWeight">600</item>
+    <item name="android:textColor">@color/text</item>
+  </style>
+  <style name="ScreenTitle">
+    <item name="android:fontFamily">sans-serif</item>
+    <item name="android:textSize">28sp</item>
+    <item name="android:lineHeight">36sp</item>
+    <item name="android:textFontWeight">500</item>
+    <item name="android:textColor">@color/text</item>
+  </style>
+  <style name="SheetTitle">
+    <item name="android:fontFamily">sans-serif</item>
+    <item name="android:textSize">22sp</item>
+    <item name="android:lineHeight">28sp</item>
+    <item name="android:textFontWeight">500</item>
+    <item name="android:textColor">@color/text</item>
+  </style>
+  <style name="RowTitle">
+    <item name="android:fontFamily">sans-serif</item>
+    <item name="android:textSize">16sp</item>
+    <item name="android:lineHeight">24sp</item>
+    <item name="android:textFontWeight">500</item>
+    <item name="android:textColor">@color/text</item>
+  </style>
+  <style name="RowSub">
+    <item name="android:fontFamily">sans-serif</item>
+    <item name="android:textSize">14sp</item>
+    <item name="android:lineHeight">20sp</item>
+    <item name="android:textFontWeight">400</item>
+    <item name="android:textColor">@color/text2</item>
+  </style>
+  <style name="Body">
+    <item name="android:fontFamily">sans-serif</item>
+    <item name="android:textSize">16sp</item>
+    <item name="android:lineHeight">24sp</item>
+    <item name="android:textFontWeight">400</item>
+    <item name="android:textColor">@color/text2</item>
+  </style>
+  <style name="GroupLabel">
+    <item name="android:fontFamily">sans-serif</item>
+    <item name="android:textSize">14sp</item>
+    <item name="android:lineHeight">20sp</item>
+    <item name="android:textFontWeight">600</item>
+    <item name="android:textColor">@color/primary</item>
+  </style>
+  <style name="ButtonText">
+    <item name="android:fontFamily">sans-serif</item>
+    <item name="android:textSize">16sp</item>
+    <item name="android:lineHeight">24sp</item>
+    <item name="android:textFontWeight">600</item>
+    <item name="android:textColor">@color/on_primary</item>
+  </style>
+</resources>

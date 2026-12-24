@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="demo_conditions">Điều kiện</string>
+  <string name="demo_manager">Ẩn Manager</string>
+  <string name="demo_props">Ẩn dấu vết ROM</string>
+  <string name="demo_usb">Gỡ lỗi USB</string>
+  <string name="demo_hidden">Đã ẩn</string>
+  <string name="demo_hiding">Đang ẩn…</string>
+  <string name="demo_held">Bank mode đang giữ</string>
+  <string name="demo_usb_on">Đang bật, app bank sẽ chặn</string>
+  <string name="demo_usb_off">Đã tắt</string>
+  <string name="demo_banks">App ngân hàng</string>
+  <string name="demo_banks_sub">4 app · Bank mode tắt</string>
+  <string name="demo_search">Tìm app</string>
+  <string name="demo_none">Không có app nào khớp</string>
+  <string name="demo_pick_one">Chọn ít nhất 1 app</string>
+  <string name="demo_bank">Bank mode</string>
+  <string name="demo_bank_sub">Tự khoá lại khi có gì thay đổi</string>
+  <string name="demo_chosen">Đã chọn · 4</string>
+  <string name="demo_all">Tất cả app</string>
+  <string name="demo_long">Ngân hàng Thương mại Cổ phần Ngoại thương Việt Nam Digibank</string>
+  <string name="demo_preparing">Đang chuẩn bị 4 app</string>
+  <string name="demo_failed">Chưa chuẩn bị xong</string>
+  <string name="demo_why">Không gán được keybox cho 1 app</string>
+  <string name="demo_retry">Thử lại</string>
+  <string name="demo_hide">Ẩn đi</string>
+  <string name="demo_bank_title">Tắt bank mode?</string>
+  <string name="demo_bank_body">Điện thoại sẽ không tự khoá lại nữa. Các công tắc giữ nguyên như hiện tại.</string>
+  <string name="demo_bank_yes">Tắt bank mode</string>
+  <string name="demo_bank_no">Giữ lại</string>
+  <string name="demo_snack">Đã thêm MB Bank. Mở lại app để áp dụng.</string>
+  <string name="demo_undo">Hoàn tác</string>
+</resources>

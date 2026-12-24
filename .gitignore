@@ -1,0 +1,5 @@
+app_source/*.keystore
+app_source/*.apk
+app_source/*.idsig
+app_source/module/Deck.apk
+.DS_Store

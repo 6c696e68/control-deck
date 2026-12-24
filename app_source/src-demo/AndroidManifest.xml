@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Installed beside the real app as com.local.ctrldeck.demo; never shipped. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.local.ctrldeck" android:versionCode="1" android:versionName="demo">
+    <uses-sdk android:minSdkVersion="34" android:targetSdkVersion="36"/>
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES"/>
+    <application android:label="Deck demo" android:icon="@mipmap/ic_launcher" android:theme="@style/AppTheme"
+        android:enableOnBackInvokedCallback="true">
+        <activity android:name="com.local.ctrldeck.DemoActivity" android:exported="true"
+            android:showWhenLocked="true" android:turnScreenOn="true" android:launchMode="singleTask"/>
+    </application>
+</manifest>

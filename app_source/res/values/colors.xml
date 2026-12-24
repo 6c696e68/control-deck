@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <color name="bg">@android:color/system_surface_container_light</color>
+  <color name="group">@android:color/system_surface_bright_light</color>
+  <color name="sheet">@android:color/system_surface_container_low_light</color>
+  <color name="field">@android:color/system_surface_bright_light</color>
+  <color name="text">@android:color/system_on_surface_light</color>
+  <color name="text2">@android:color/system_on_surface_variant_light</color>
+  <color name="primary">@android:color/system_primary_light</color>
+  <color name="on_primary">@android:color/system_on_primary_light</color>
+  <color name="tonal">@android:color/system_secondary_container_light</color>
+  <color name="on_tonal">@android:color/system_on_secondary_container_light</color>
+  <color name="hero">@android:color/system_primary_container_light</color>
+  <color name="on_hero">@android:color/system_on_primary_container_light</color>
+  <color name="neutral">@android:color/system_surface_container_highest_light</color>
+  <color name="error_bg">@android:color/system_error_container_light</color>
+  <color name="on_error_bg">@android:color/system_on_error_container_light</color>
+  <color name="error">@android:color/system_error_light</color>
+  <color name="on_error">@android:color/system_on_error_light</color>
+  <color name="outline">@android:color/system_outline_light</color>
+  <color name="line">@android:color/system_outline_variant_light</color>
+  <color name="snack">@android:color/system_surface_container_highest_dark</color>
+  <color name="on_snack">@android:color/system_on_surface_dark</color>
+  <color name="snack_action">@android:color/system_primary_dark</color>
+  <color name="ok_bg">#C4EED0</color>
+  <color name="on_ok">#072711</color>
+  <color name="warn_bg">#FFDEA6</color>
+  <color name="on_warn">#271900</color>
+  <color name="ripple">#1F000000</color>
+  <!-- Kept until the WebView screen is removed. -->
+  <color name="icon_bg">#FF12141B</color>
+</resources>

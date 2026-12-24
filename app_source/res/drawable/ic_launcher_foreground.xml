@@ -1,0 +1,11 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+  <!-- top pill track (ON) -->
+  <path android:pathData="M37,40 h34 a9,9 0 0 1 0,18 h-34 a9,9 0 0 1 0,-18 z" android:fillColor="#3359E6A8"/>
+  <!-- top knob ON (right, green) -->
+  <path android:pathData="M71,49 m-8.5,0 a8.5,8.5 0 1,0 17,0 a8.5,8.5 0 1,0 -17,0z" android:fillColor="#FF59E6A8"/>
+  <!-- bottom pill track (OFF) -->
+  <path android:pathData="M37,62 h34 a9,9 0 0 1 0,18 h-34 a9,9 0 0 1 0,-18 z" android:fillColor="#22FFFFFF"/>
+  <!-- bottom knob OFF (left, grey) -->
+  <path android:pathData="M37,71 m-8.5,0 a8.5,8.5 0 1,0 17,0 a8.5,8.5 0 1,0 -17,0z" android:fillColor="#FF8A93A6"/>
+</vector>

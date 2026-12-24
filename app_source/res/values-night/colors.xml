@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <color name="bg">@android:color/system_surface_dark</color>
+  <color name="group">@android:color/system_surface_container_dark</color>
+  <color name="sheet">@android:color/system_surface_container_high_dark</color>
+  <color name="field">@android:color/system_surface_container_high_dark</color>
+  <color name="text">@android:color/system_on_surface_dark</color>
+  <color name="text2">@android:color/system_on_surface_variant_dark</color>
+  <color name="primary">@android:color/system_primary_dark</color>
+  <color name="on_primary">@android:color/system_on_primary_dark</color>
+  <color name="tonal">@android:color/system_secondary_container_dark</color>
+  <color name="on_tonal">@android:color/system_on_secondary_container_dark</color>
+  <color name="hero">@android:color/system_primary_container_dark</color>
+  <color name="on_hero">@android:color/system_on_primary_container_dark</color>
+  <color name="neutral">@android:color/system_surface_container_highest_dark</color>
+  <color name="error_bg">@android:color/system_error_container_dark</color>
+  <color name="on_error_bg">@android:color/system_on_error_container_dark</color>
+  <color name="error">@android:color/system_error_dark</color>
+  <color name="on_error">@android:color/system_on_error_dark</color>
+  <color name="outline">@android:color/system_outline_dark</color>
+  <color name="line">@android:color/system_outline_variant_dark</color>
+  <color name="snack">@android:color/system_surface_container_highest_light</color>
+  <color name="on_snack">@android:color/system_on_surface_light</color>
+  <color name="snack_action">@android:color/system_primary_light</color>
+  <color name="ok_bg">#0F5223</color>
+  <color name="on_ok">#C4EED0</color>
+  <color name="warn_bg">#5C4300</color>
+  <color name="on_warn">#FFDEA6</color>
+  <color name="ripple">#29FFFFFF</color>
+</resources>
