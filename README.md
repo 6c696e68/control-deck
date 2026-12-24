@@ -32,6 +32,12 @@ sh app_source/tests/run.sh
 
 Bản tự build có chữ ký khác, nên phải gỡ app Control Deck cũ trước khi cài đè.
 
+## Module đi kèm
+
+### `device_info_guard`
+
+Module KernelSU/Magisk tự viết, đổi profile `ro.*` lúc chạy bằng `resetprop`, có sao lưu giá trị gốc, khôi phục, và cơ chế cứu hộ. Không ghi partition, không sửa IMEI/serial/TEE/boot — xem `device_info_guard/README.md`.
+
 ## Tình trạng
 
 Bản này đã thử các luồng chính trên máy ảo Android 16 (một số phần giả lập). Chưa thử xong trên máy thật. Dùng thì tự chịu rủi ro và nên có cách cứu máy khi bootloop.

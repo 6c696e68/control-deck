@@ -1,0 +1,74 @@
+# Device Info Guard default profile for Xiaomi 15 dada / xiaomi.eu OS3.0.307.0.WOCCNXM.
+# name=Xiaomi 15 Global 24129PN74G
+# description=Profile khop may dang cam ADB: dada, OS3.0.307.0.WOCCNXM, model 24129PN74G.
+# Only ro.* keys are applied by default. persist.* keys are blocked unless ALLOW_PERSIST=1.
+
+ro.build.host=c5-build-66.bj.xiaomi.com
+ro.build.description=dada-user 16 BP2A.250605.031.A3 OS3.0.307.0.WOCCNXM release-keys
+ro.build.fingerprint=Xiaomi/dada/dada:16/BP2A.250605.031.A3/OS3.0.307.0.WOCCNXM:user/release-keys
+ro.build.type=user
+ro.build.tags=release-keys
+ro.build.selinux=0
+ro.build.version.security_patch=2026-04-01
+ro.debuggable=0
+ro.secure=1
+ro.adb.secure=1
+
+ro.product.brand=Xiaomi
+ro.product.manufacturer=Xiaomi
+ro.product.model=24129PN74G
+ro.product.name=dada
+ro.product.device=dada
+ro.product.marketname=Xiaomi 15
+ro.product.cert=24129PN74G
+ro.product.brand_for_attestation=Xiaomi
+ro.product.manufacturer_for_attestation=Xiaomi
+ro.product.model_for_attestation=24129PN74G
+ro.product.name_for_attestation=dada
+ro.product.device_for_attestation=dada
+ro.product.first_api_level=35
+
+ro.product.system.brand=Xiaomi
+ro.product.system.manufacturer=Xiaomi
+ro.product.system.model=24129PN74G
+ro.product.system.name=dada
+ro.product.system.device=dada
+
+ro.product.system_ext.brand=Xiaomi
+ro.product.system_ext.manufacturer=Xiaomi
+ro.product.system_ext.model=24129PN74G
+ro.product.system_ext.name=dada
+ro.product.system_ext.device=dada
+
+ro.product.vendor.brand=Xiaomi
+ro.product.vendor.manufacturer=Xiaomi
+ro.product.vendor.model=24129PN74G
+ro.product.vendor.name=dada
+ro.product.vendor.device=dada
+ro.product.vendor.marketname=Xiaomi 15
+
+ro.product.odm.brand=Xiaomi
+ro.product.odm.manufacturer=Xiaomi
+ro.product.odm.model=24129PN74G
+ro.product.odm.name=dada
+ro.product.odm.device=dada
+ro.product.odm.marketname=Xiaomi 15
+ro.product.odm.cert=24129PN74G
+
+ro.system.build.fingerprint=Xiaomi/dada/dada:16/BP2A.250605.031.A3/OS3.0.307.0.WOCCNXM:user/release-keys
+ro.system_ext.build.fingerprint=Xiaomi/dada/dada:16/BP2A.250605.031.A3/OS3.0.307.0.WOCCNXM:user/release-keys
+ro.product.build.fingerprint=Xiaomi/dada/dada:16/BP2A.250605.031.A3/OS3.0.307.0.WOCCNXM:user/release-keys
+ro.vendor.build.fingerprint=Xiaomi/dada/dada:16/BP2A.250605.031.A3/OS3.0.307.0.WOCCNXM:user/release-keys
+ro.odm.build.fingerprint=Xiaomi/dada/dada:16/BP2A.250605.031.A3/OS3.0.307.0.WOCCNXM:user/release-keys
+ro.bootimage.build.fingerprint=Xiaomi/dada/dada:16/BP2A.250605.031.A3/OS3.0.307.0.WOCCNXM:user/release-keys
+ro.system_dlkm.build.fingerprint=Xiaomi/dada/dada:16/BP2A.250605.031.A3/OS3.0.307.0.WOCCNXM:user/release-keys
+ro.vendor_dlkm.build.fingerprint=Xiaomi/dada/dada:16/BP2A.250605.031.A3/OS3.0.307.0.WOCCNXM:user/release-keys
+ro.vendor.build.security_patch=2026-02-01
+
+# Runtime-visible boot-chain surface only. This does not change real bootloader/TEE state.
+ro.boot.verifiedbootstate=green
+ro.boot.vbmeta.device_state=locked
+ro.boot.flash.locked=1
+ro.boot.veritymode=enforcing
+ro.boot.warranty_bit=0
+ro.warranty_bit=0

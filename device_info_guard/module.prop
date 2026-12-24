@@ -1,0 +1,6 @@
+id=device_info_guard
+name=Device Info Guard (Safe Deep Runtime Spoof)
+version=1.1
+versionCode=11
+author=local
+description=Systemless runtime device-info profile picker with original prop backup, restore, disable rescue, and late boot apply. Does not edit real hardware IDs, partitions, NV/EFS, TEE, or boot chain.
